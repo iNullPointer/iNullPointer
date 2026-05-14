@@ -28,7 +28,7 @@ After entering university mid-cycle, I found myself in the middle of a complex "
 ---
 
 ## 📂 Current Quests (Repositories)
-- [Jornada-Dados](https://github.com/iNullPointer/Jornada-Dados): My main study log and project repository.
+- [Data-Journey](https://github.com/iNullPointer/Data-Journey): My main study log and project repository.
 
 ---
 

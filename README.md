@@ -12,7 +12,6 @@ After entering university mid-cycle, I found myself in the middle of a complex "
 - 🔭 **Current Goal:** Mastering Hardware basics and SQL fundamentals.
 - 🧪 **Primary Focus:** Database Architecture & Data Integrity.
 - 🛡️ **Secondary Interest:** Cybersecurity (The shield for my data).
-- ⚡ **Fun Fact:** My name is a tribute to the most famous bug in history—because every great architect started by fixing a "Null Pointer".
 
 ---
 

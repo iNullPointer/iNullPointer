@@ -30,8 +30,3 @@ After entering university mid-cycle, I found myself in the middle of a complex "
 - [Data-Journey](https://github.com/iNullPointer/Data-Journey): My main study log and project repository.
 
 ---
-
-📫 **How to find me:**
-[LinkedIn] | [University Email]
-
-*"Data is the new gold, and I'm learning how to build the vault."*
